@@ -1,88 +1,105 @@
+<p align="center">
+
 # Daniil Nikolaev
 
 QA Automation Engineer • System Analyst • Mentor
 
 Creator of the **BANK testing platform** for learning QA Automation and API testing.
 
-I build tools and infrastructure that help engineers learn real-world testing:
-- API testing
-- automation testing
-- CI/CD pipelines
-- microservices testing
+</p>
 
 ---
 
-# Main Project
+# 🏦 Main Project
 
 ## BANK Test Platform
 
-A training platform that simulates a banking system for QA engineers.
+A training platform that simulates a **real banking system for QA engineers**.
 
-Students can practice:
+Students can practice real-world testing scenarios:
 
-• REST API testing  
-• automation testing with Pytest  
-• CI/CD pipelines with Jenkins  
-• working with PostgreSQL  
-• Kafka and message brokers  
-• Redis caching  
+- REST API testing
+- automation testing with Pytest
+- CI/CD pipelines with Jenkins
+- PostgreSQL databases
+- Kafka messaging systems
+- Redis caching
+- Swagger API documentation
 
-Repository
+### Platform repository
 
 https://github.com/danilfg/bank-test-platform
 
-Automation tests
+### Automation tests
 
 https://github.com/danilfg/bank-test-platform-tests
 
 ---
 
-# Technologies
+# 🛠 Technologies
 
-Python  
-Pytest  
-Docker  
-PostgreSQL  
-Kafka  
-Redis  
-Jenkins  
-Allure  
-REST API  
-Swagger
+<p>
 
----
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kafka-000000?logo=apachekafka"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/Allure-Test%20Reports-orange"/>
 
-# Educational Projects
-
-I also create repositories for learning QA:
-
-• API testing  
-• Kafka and message brokers  
-• logging and observability  
-• DevTools practice
+</p>
 
 ---
 
-# Content
+# 📚 Educational repositories
 
-YouTube (English)  
+Repositories created for learning QA:
+
+- API testing practice
+- Kafka and message brokers
+- ELK stack logging
+- DevTools practice
+
+---
+
+# 🎥 Content
+
+### YouTube
+
+🇬🇧 English  
 https://youtube.com/@EasyITwithDaniil
 
-YouTube (Russian)  
+🇷🇺 Russian  
 https://youtube.com/@aqa_pro
 
-Telegram  
+### Telegram
+
 https://t.me/danilfg
 
 ---
 
-# About me
+# 📊 GitHub Stats
 
-I work as a QA Automation Engineer and build educational platforms that help engineers practice testing in real systems.
+<p>
 
-My goal is to create realistic environments where students can learn:
+<img src="https://github-readme-stats.vercel.app/api?username=danilfg&show_icons=true"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danilfg&layout=compact"/>
+
+</p>
+
+---
+
+# 👨‍💻 About
+
+I build educational platforms that help engineers practice testing in **real distributed systems**.
+
+My focus areas:
 
 - API testing
 - automation testing
-- CI/CD
-- distributed systems
+- CI/CD pipelines
+- microservices testing
+- observability
