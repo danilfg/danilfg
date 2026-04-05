@@ -80,15 +80,11 @@ https://t.me/danilfg
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Stats
 
-<p>
+![Daniil's GitHub stats](https://github-readme-stats.vercel.app/api?username=danilfg&show_icons=true&theme=default&hide_border=true)
 
-<img src="https://github-readme-stats.vercel.app/api?username=danilfg&show_icons=true"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danilfg&layout=compact"/>
-
-</p>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=danilfg&layout=compact&hide_border=true)
 
 ---
 
