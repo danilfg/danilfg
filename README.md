@@ -2,7 +2,7 @@
 
 # Daniil Nikolaev
 
-QA Automation Engineer • System Analyst • Mentor
+Testing Infrastructure Architect • QA Automation Expert • Mentor
 
 Creator of the **BANK testing platform** for learning QA Automation and API testing.
 
