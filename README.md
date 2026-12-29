@@ -65,15 +65,8 @@ I work across several domains, from educational platforms to developer and produ
 | Domain | Product | Purpose |
 | --- | --- | --- |
 | Education | **[LingoInView](https://chromewebstore.google.com/detail/lingoinview/cnjlfenkaepeepkegomanddlaemhccad)** | Learn languages through video subtitles and flashcards. |
-| Education | **IT Roadmaps / ML Roadmap** | Interactive learning paths with real coding and SQL exercises. |
 | Education | **EasyITLab** | Engineering education ecosystem, practical environments and learning services. |
-| Developer tools | **[Codex Usage Planner](https://github.com/danilfg/codex-usage-planner)** | Plan AI coding tasks and evaluate usage. |
-| Developer tools | **[Codex Usage Monitor](https://github.com/danilfg/codex-usage-monitor)** | A local VS Code status-bar monitor for Codex usage. |
-| Applied AI | **Easy LLM Check** | Automated assignment reviews combining deterministic checks and a local LLM. |
 | Productivity | **[Lexumi](https://github.com/danilfg/lexumi)** | Offline document and ebook reader for Apple Silicon. |
-| Career tech | **EasyJobs** | IT vacancy aggregation and market analytics. |
-| Content discovery | **Easy Parser** | Search and analyze publicly available social content. |
-| Media & curation | **TubeFolders** | Create and share curated collections of YouTube channels. |
 | Engineering resources | **[Helpers](https://github.com/danilfg/helpers)** | Technical guides, development tools and examples. |
 
 ## Technical focus
