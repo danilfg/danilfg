@@ -65,7 +65,8 @@ I work across several domains, from educational platforms to developer and produ
 | Domain | Product | Purpose |
 | --- | --- | --- |
 | Education | **[LingoInView](https://chromewebstore.google.com/detail/lingoinview/cnjlfenkaepeepkegomanddlaemhccad)** | Learn languages through video subtitles and flashcards. |
-| Education | **EasyITLab** | Engineering education ecosystem, practical environments and learning services. |
+| Education | **[EasyITLab](https://easyitlab.tech/)** | Engineering education ecosystem, practical environments and learning services. |
+| Education | **[IT Roadmaps](https://itroadmaps.tech/)** | Interactive learning paths and hands-on Python, SQL, Linux and PowerShell practice. |
 | Productivity | **[Lexumi](https://github.com/danilfg/lexumi)** | Offline document and ebook reader for Apple Silicon. |
 | Engineering resources | **[Helpers](https://github.com/danilfg/helpers)** | Technical guides, development tools and examples. |
 
