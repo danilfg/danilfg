@@ -94,14 +94,9 @@
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-3776AB?style=for-the-badge&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
-## Профессиональные интересы
+## Обмен инженерным опытом
 
-- Solutions Architecture / Integration Architecture
-- AI Solutions Architecture / Applied AI
-- Распределённые системы и корпоративные ИИ-интеграции
-- Продуктовая инженерия с нуля (0-to-1) / Forward Deployed Engineering
-
-Помимо инженерной работы, занимаюсь менторством и создаю образовательные материалы.
+Занимаюсь менторством и публикую технические материалы по Python, интеграциям, распределённым системам и инженерному качеству. Мои [инженерные руководства и примеры](https://github.com/danilfg/helpers) дополняют представленные выше проекты.
 
 ## Контакты
 
