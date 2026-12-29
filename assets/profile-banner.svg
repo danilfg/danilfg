@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Daniil Nikolaev — Solutions Architect, Banking Integrations &amp; Applied AI</title>
+  <title id="title">Daniil Nikolaev — Solutions Architect, Distributed Systems &amp; Applied AI</title>
   <desc id="desc">Dark navy banner with cyan and violet architecture nodes connecting APIs, events, data and AI.</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
@@ -22,7 +22,7 @@
   <text x="52" y="76" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="3" fill="#5EEAD4">ENGINEERING PORTFOLIO</text>
   <text x="48" y="151" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#F8FAFC">Daniil Nikolaev</text>
   <text x="52" y="199" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="600" fill="#C5D6F1">Solutions Architect</text>
-  <text x="52" y="234" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#9FB4D2">Banking Integrations &amp; Applied AI</text>
+  <text x="52" y="234" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#9FB4D2">Distributed Systems &amp; Applied AI</text>
   <rect x="52" y="264" width="450" height="1" fill="#516785" opacity=".8"/>
   <text x="52" y="290" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="600" fill="#A5B5D3" letter-spacing="1">SYSTEM DESIGN  /  PYTHON  /  RAG  /  KAFKA</text>
   <g stroke-width="2" fill="none">
