@@ -24,25 +24,25 @@ My primary focus is solutions architecture: system boundaries, API and event con
   <tr>
     <td width="50%" valign="top">
       <img src="assets/easyai.svg" alt="EASY AI — AI video editing" width="100%"><br><br>
-      AI-powered video editor for selecting shorts, editing long videos and reviewing cuts. Local model execution is implemented; ChatGPT integration is planned.<br><br>
+      <strong>EASY AI</strong> is an AI-powered video editor for selecting shorts, editing long videos and reviewing cuts. Local model execution is implemented; ChatGPT integration is planned.<br><br>
       <sub>Private source code</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/danilfg/mac-m1-8gb-school/blob/main/README.en.md"><img src="assets/studytutor.svg" alt="StudyTutor — local AI, RAG and OCR" width="100%"></a><br><br>
       A local AI learning assistant designed for MacBook Air M1 with 8 GB of memory: RAG, OCR and moderation. Experimental pre-release; full target-device validation is pending.<br><br>
-      <a href="https://github.com/danilfg/mac-m1-8gb-school/blob/main/README.en.md">Repository</a> · <a href="https://github.com/danilfg/mac-m1-8gb-school/releases">Releases</a>
+      <a href="https://github.com/danilfg/mac-m1-8gb-school/blob/main/README.en.md">StudyTutor repository</a> · <a href="https://github.com/danilfg/mac-m1-8gb-school/releases">Releases</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/danilfg/bank-test-platform"><img src="assets/bank.svg" alt="EasyITLab Bank — distributed systems and APIs" width="100%"></a><br><br>
       Banking integration and testing lab: FastAPI microservices, REST/OpenAPI, Kafka/AsyncAPI, PostgreSQL, Redis and CI/CD examples.<br><br>
-      <a href="https://github.com/danilfg/bank-test-platform">Repository</a> · <a href="https://github.com/danilfg/bank-test-platform-tests">Automated tests</a>
+      <a href="https://github.com/danilfg/bank-test-platform">EasyITLab Bank repository</a> · <a href="https://github.com/danilfg/bank-test-platform-tests">Automated tests</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/danilfg/ai-models"><img src="assets/models.svg" alt="AI Models Hub — model selection and infrastructure" width="100%"></a><br><br>
       A catalog of local AI models: hardware requirements, formats, runtime compatibility and license information.<br><br>
-      <a href="https://github.com/danilfg/ai-models">Repository</a> · <a href="https://danilfg.github.io/ai-models/">Browse catalog</a>
+      <a href="https://github.com/danilfg/ai-models">AI Models Hub repository</a> · <a href="https://danilfg.github.io/ai-models/">Browse catalog</a>
     </td>
   </tr>
 </table>
