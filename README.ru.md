@@ -65,7 +65,8 @@
 | Направление | Продукт | Назначение |
 | --- | --- | --- |
 | Образование | **[LingoInView](https://chromewebstore.google.com/detail/lingoinview/cnjlfenkaepeepkegomanddlaemhccad)** | Изучение языков по субтитрам видео и карточкам слов. |
-| Образование | **EasyITLab** | Экосистема инженерного обучения, практические стенды и учебные сервисы. |
+| Образование | **[EasyITLab](https://easyitlab.tech/)** | Экосистема инженерного обучения, практические стенды и учебные сервисы. |
+| Образование | **[IT Roadmaps](https://itroadmaps.tech/)** | Интерактивные роудмапы и тренажёры Python, SQL, Linux и PowerShell. |
 | Продуктивность | **[Lexumi](https://github.com/danilfg/lexumi)** | Офлайн-читалка документов и электронных книг для Apple Silicon. |
 | Инженерные ресурсы | **[Helpers](https://github.com/danilfg/helpers)** | Технические руководства, инструменты разработки и примеры. |
 
