@@ -16,7 +16,18 @@
 
 I'm a Solutions Architect focused on distributed systems, integrations and applied AI. I design and develop software solutions across financial services, education, media and productivity.
 
-My primary focus is solutions architecture: system boundaries, API and event contracts, data flows, integration patterns and architectural decisions. I also build my own products from concept to implementation. Python, QA automation, CI/CD and testing infrastructure are additional hands-on engineering competencies.
+My primary focus is solutions architecture: system boundaries, API and event contracts, data flows, integration patterns and architectural decisions. I combine architecture with hands-on engineering, using Python, automated testing, CI/CD and observability to support reliable delivery.
+
+## Independent Product Engineering (0 → 1)
+
+In my own projects, I work as an **Independent Product Engineer**. I build products from scratch, taking them from an idea and problem definition to architecture, implementation and release.
+
+- Define the product scope, user workflows and technical requirements.
+- Design system architecture, data models, APIs and integrations.
+- Build backend services and user interfaces, integrating AI where it adds value.
+- Test, package, deploy and iterate on the product as it matures.
+
+My product work spans web platforms, desktop applications, browser extensions and AI systems. Some are publicly released, such as LingoInView; others are experimental or still in development.
 
 ## Featured products & engineering projects
 
@@ -88,7 +99,7 @@ I work across several domains, from educational platforms to developer and produ
 - Solutions Architecture / Integration Architecture
 - AI Solutions Architecture / Applied AI
 - Distributed systems and enterprise AI integration
-- Designing and building software products
+- 0-to-1 Product Engineering / Forward Deployed Engineering
 
 Alongside engineering, I mentor developers and create learning resources.
 
