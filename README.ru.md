@@ -24,25 +24,25 @@
   <tr>
     <td width="50%" valign="top">
       <img src="assets/easyai.svg" alt="EASY AI — AI video editing" width="100%"><br><br>
-      ИИ-редактор видео: подбор коротких фрагментов, автоматический монтаж длинных видео и ручная редактура. Локальные модели уже поддерживаются; интеграция с ChatGPT запланирована.<br><br>
+      <strong>EASY AI</strong> — ИИ-редактор видео: подбор коротких фрагментов, автоматический монтаж длинных видео и ручная редактура. Локальные модели уже поддерживаются; интеграция с ChatGPT запланирована.<br><br>
       <sub>Исходный код закрыт</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/danilfg/mac-m1-8gb-school"><img src="assets/studytutor.svg" alt="StudyTutor — local AI, RAG and OCR" width="100%"></a><br><br>
       Локальный ИИ-помощник для обучения, ориентированный на MacBook Air M1 с 8 ГБ памяти: RAG, OCR и модерация. Экспериментальная версия, полная проверка на целевых устройствах ещё предстоит.<br><br>
-      <a href="https://github.com/danilfg/mac-m1-8gb-school">Репозиторий</a> · <a href="https://github.com/danilfg/mac-m1-8gb-school/releases">Релизы</a>
+      <a href="https://github.com/danilfg/mac-m1-8gb-school">Репозиторий StudyTutor</a> · <a href="https://github.com/danilfg/mac-m1-8gb-school/releases">Релизы</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/danilfg/bank-test-platform"><img src="assets/bank.svg" alt="EasyITLab Bank — distributed systems and APIs" width="100%"></a><br><br>
       Банковский учебный стенд для интеграций и тестирования: микросервисы FastAPI, REST/OpenAPI, Kafka/AsyncAPI, PostgreSQL, Redis и примеры CI/CD.<br><br>
-      <a href="https://github.com/danilfg/bank-test-platform">Репозиторий</a> · <a href="https://github.com/danilfg/bank-test-platform-tests">Автотесты</a>
+      <a href="https://github.com/danilfg/bank-test-platform">Репозиторий EasyITLab Bank</a> · <a href="https://github.com/danilfg/bank-test-platform-tests">Автотесты</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/danilfg/ai-models"><img src="assets/models.svg" alt="AI Models Hub — model selection and infrastructure" width="100%"></a><br><br>
       Каталог локальных ИИ-моделей: подбор под оборудование, форматы, совместимость сред выполнения и сведения о лицензиях.<br><br>
-      <a href="https://github.com/danilfg/ai-models">Репозиторий</a> · <a href="https://danilfg.github.io/ai-models/">Каталог</a>
+      <a href="https://github.com/danilfg/ai-models">Репозиторий AI Models Hub</a> · <a href="https://danilfg.github.io/ai-models/">Каталог</a>
     </td>
   </tr>
 </table>
