@@ -1,99 +1,50 @@
-<p align="center">
+**EN** | [RU](README.ru.md)
 
 # Daniil Nikolaev
 
-Testing Infrastructure Architect • QA Automation Expert • Mentor
+**Solutions Architect | Banking Integrations & Applied AI**
 
-Creator of the **BANK testing platform** for learning QA Automation and API testing.
+Distributed systems · API and event-driven architecture · Python · Local LLMs & RAG
 
-</p>
+I design integration solutions in the banking domain and build practical AI applications. My background in QA automation and testing infrastructure informs how I approach architecture: explicit contracts, reliability, observability and verifiable results.
 
----
+I am particularly interested in local AI systems, enterprise integrations and AI-enabled products.
 
-# 🏦 Main Project
+## Selected engineering projects
 
-## BANK Test Platform
+| Project | What it demonstrates |
+| --- | --- |
+| **[StudyTutor](https://github.com/danilfg/mac-m1-8gb-school/blob/main/README.en.md)** | A local AI assistant designed for a MacBook Air M1 with 8 GB of memory. Local inference, document retrieval (RAG), OCR and moderation. Experimental pre-release; full validation on physical target devices is pending. |
+| **[EasyITLab Bank](https://github.com/danilfg/bank-test-platform)** | A public banking integration and testing lab with FastAPI microservices, REST/OpenAPI, Kafka/AsyncAPI, PostgreSQL and Redis. Includes CI/CD and observability examples. [Automated tests](https://github.com/danilfg/bank-test-platform-tests). |
+| **[AI Models Hub](https://github.com/danilfg/ai-models)** | A bilingual catalog of local AI models with hardware requirements, runtime compatibility, model formats and license information. [Interactive catalog](https://danilfg.github.io/ai-models/). |
+| **EASY AI** | A local-first video editing application for Apple Silicon: AI-assisted clip selection and long-form editing. Source code is private. |
 
-A training platform that simulates a **real banking system for QA engineers**.
+### Other projects
 
-Students can practice real-world testing scenarios:
+- **[LingoInView](https://chromewebstore.google.com/detail/lingoinview/cnjlfenkaepeepkegomanddlaemhccad)** — a Chrome extension for learning languages while watching videos.
+- **[Lexumi](https://github.com/danilfg/lexumi)** — an offline universal document and ebook reader for Apple Silicon.
+- **[Engineering resources](https://github.com/danilfg/helpers)** — a collection of development tools, technical guides and examples.
 
-- REST API testing
-- automation testing with Pytest
-- CI/CD pipelines with Jenkins
-- PostgreSQL databases
-- Kafka messaging systems
-- Redis caching
-- Swagger API documentation
+## Technical focus
 
-### Platform repository
+| Area | Technologies and practices |
+| --- | --- |
+| Solutions architecture | System design, distributed systems, integration patterns, API contracts, event-driven architecture |
+| Integration & backend | Python, FastAPI, REST, OpenAPI, Kafka, AsyncAPI, PostgreSQL, Redis |
+| Applied AI | Local LLMs, RAG, embeddings, OCR, llama.cpp, Open WebUI, model selection |
+| Engineering & reliability | Pytest, Playwright, Docker, Kubernetes, Jenkins, CI/CD, observability, Allure |
 
-https://github.com/danilfg/bank-test-platform
+## Professional interests
 
-### Automation tests
+- Solutions Architect / Integration Architect
+- AI Solutions Architect / Applied AI
+- Distributed systems and enterprise AI integration
 
-https://github.com/danilfg/bank-test-platform-tests
+I also mentor engineers and create educational materials on QA automation, Python and testing in realistic distributed systems.
 
----
+## Connect
 
-# 🛠 Technologies
-
-<p>
-
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kafka-000000?logo=apachekafka"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white"/>
-<img src="https://img.shields.io/badge/Allure-Test%20Reports-orange"/>
-
-</p>
-
----
-
-# 📚 Educational repositories
-
-Repositories created for learning QA:
-
-- API testing practice
-- Kafka and message brokers
-- ELK stack logging
-- DevTools practice
-
----
-
-# 🎥 Content
-
-### YouTube
-
-🇬🇧 English  
-https://youtube.com/@EasyITwithDaniil
-
-🇷🇺 Russian  
-https://youtube.com/@aqa_pro
-
-### Telegram
-
-https://t.me/danilfg
-
----
-
-## 📊 GitHub Activity
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=danilfg)
-
----
-
-# 👨‍💻 About
-
-I build educational platforms that help engineers practice testing in **real distributed systems**.
-
-My focus areas:
-
-- API testing
-- automation testing
-- CI/CD pipelines
-- microservices testing
-- observability
+- [YouTube — English](https://www.youtube.com/@danilfg)
+- [YouTube — Russian](https://www.youtube.com/@aqa_pro)
+- [Telegram — personal](https://t.me/danilfg)
+- [Telegram — IT mentoring](https://t.me/mentor_it_tech)
