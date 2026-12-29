@@ -1,50 +1,98 @@
 **EN** | [RU](README.ru.md)
 
-# Daniil Nikolaev
+![Daniil Nikolaev — Solutions Architect, Distributed Systems & Applied AI](assets/profile-banner.svg)
 
-**Solutions Architect | Banking Integrations & Applied AI**
+<p align="center">
+  <strong>Designing systems. Building products. Applying AI.</strong>
+</p>
 
-Distributed systems · API and event-driven architecture · Python · Local LLMs & RAG
+<p align="center">
+  <a href="https://www.youtube.com/@danilfg"><img src="https://img.shields.io/badge/YouTube-EN-DC2626?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube English"></a>
+  <a href="https://www.youtube.com/@aqa_pro"><img src="https://img.shields.io/badge/YouTube-RU-DC2626?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube Russian"></a>
+  <a href="https://t.me/danilfg"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></a>
+</p>
 
-I design integration solutions in the banking domain and build practical AI applications. My background in QA automation and testing infrastructure informs how I approach architecture: explicit contracts, reliability, observability and verifiable results.
+## About me
 
-I am particularly interested in local AI systems, enterprise integrations and AI-enabled products.
+I'm a Solutions Architect focused on distributed systems, integrations and applied AI. I design and develop software solutions across financial services, education, media and productivity.
 
-## Selected engineering projects
+My primary focus is solutions architecture: system boundaries, API and event contracts, data flows, integration patterns and architectural decisions. I also build my own products from concept to implementation. Python, QA automation, CI/CD and testing infrastructure are additional hands-on engineering competencies.
 
-| Project | What it demonstrates |
-| --- | --- |
-| **[StudyTutor](https://github.com/danilfg/mac-m1-8gb-school/blob/main/README.en.md)** | A local AI assistant designed for a MacBook Air M1 with 8 GB of memory. Local inference, document retrieval (RAG), OCR and moderation. Experimental pre-release; full validation on physical target devices is pending. |
-| **[EasyITLab Bank](https://github.com/danilfg/bank-test-platform)** | A public banking integration and testing lab with FastAPI microservices, REST/OpenAPI, Kafka/AsyncAPI, PostgreSQL and Redis. Includes CI/CD and observability examples. [Automated tests](https://github.com/danilfg/bank-test-platform-tests). |
-| **[AI Models Hub](https://github.com/danilfg/ai-models)** | A bilingual catalog of local AI models with hardware requirements, runtime compatibility, model formats and license information. [Interactive catalog](https://danilfg.github.io/ai-models/). |
-| **EASY AI** | A local-first video editing application for Apple Silicon: AI-assisted clip selection and long-form editing. Source code is private. |
+## Featured products & engineering projects
 
-### Other projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/easyai.svg" alt="EASY AI — AI video editing" width="100%"><br><br>
+      AI-powered video editor for selecting shorts, editing long videos and reviewing cuts. Local model execution is implemented; ChatGPT integration is planned.<br><br>
+      <sub>Private source code</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/danilfg/mac-m1-8gb-school/blob/main/README.en.md"><img src="assets/studytutor.svg" alt="StudyTutor — local AI, RAG and OCR" width="100%"></a><br><br>
+      A local AI learning assistant designed for MacBook Air M1 with 8 GB of memory: RAG, OCR and moderation. Experimental pre-release; full target-device validation is pending.<br><br>
+      <a href="https://github.com/danilfg/mac-m1-8gb-school/blob/main/README.en.md">Repository</a> · <a href="https://github.com/danilfg/mac-m1-8gb-school/releases">Releases</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/danilfg/bank-test-platform"><img src="assets/bank.svg" alt="EasyITLab Bank — distributed systems and APIs" width="100%"></a><br><br>
+      Banking integration and testing lab: FastAPI microservices, REST/OpenAPI, Kafka/AsyncAPI, PostgreSQL, Redis and CI/CD examples.<br><br>
+      <a href="https://github.com/danilfg/bank-test-platform">Repository</a> · <a href="https://github.com/danilfg/bank-test-platform-tests">Automated tests</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/danilfg/ai-models"><img src="assets/models.svg" alt="AI Models Hub — model selection and infrastructure" width="100%"></a><br><br>
+      A catalog of local AI models: hardware requirements, formats, runtime compatibility and license information.<br><br>
+      <a href="https://github.com/danilfg/ai-models">Repository</a> · <a href="https://danilfg.github.io/ai-models/">Browse catalog</a>
+    </td>
+  </tr>
+</table>
 
-- **[LingoInView](https://chromewebstore.google.com/detail/lingoinview/cnjlfenkaepeepkegomanddlaemhccad)** — a Chrome extension for learning languages while watching videos.
-- **[Lexumi](https://github.com/danilfg/lexumi)** — an offline universal document and ebook reader for Apple Silicon.
-- **[Engineering resources](https://github.com/danilfg/helpers)** — a collection of development tools, technical guides and examples.
+## More of my products
+
+I work across several domains, from educational platforms to developer and productivity tools. Some projects are private or experimental; public links are included where available.
+
+| Domain | Product | Purpose |
+| --- | --- | --- |
+| Education | **[LingoInView](https://chromewebstore.google.com/detail/lingoinview/cnjlfenkaepeepkegomanddlaemhccad)** | Learn languages through video subtitles and flashcards. |
+| Education | **IT Roadmaps / ML Roadmap** | Interactive learning paths with real coding and SQL exercises. |
+| Education | **EasyITLab** | Engineering education ecosystem, practical environments and learning services. |
+| Developer tools | **[Codex Usage Planner](https://github.com/danilfg/codex-usage-planner)** | Plan AI coding tasks and evaluate usage. |
+| Developer tools | **[Codex Usage Monitor](https://github.com/danilfg/codex-usage-monitor)** | A local VS Code status-bar monitor for Codex usage. |
+| Applied AI | **Easy LLM Check** | Automated assignment reviews combining deterministic checks and a local LLM. |
+| Productivity | **[Lexumi](https://github.com/danilfg/lexumi)** | Offline document and ebook reader for Apple Silicon. |
+| Career tech | **EasyJobs** | IT vacancy aggregation and market analytics. |
+| Content discovery | **Easy Parser** | Search and analyze publicly available social content. |
+| Media & curation | **TubeFolders** | Create and share curated collections of YouTube channels. |
+| Engineering resources | **[Helpers](https://github.com/danilfg/helpers)** | Technical guides, development tools and examples. |
 
 ## Technical focus
 
-| Area | Technologies and practices |
-| --- | --- |
-| Solutions architecture | System design, distributed systems, integration patterns, API contracts, event-driven architecture |
-| Integration & backend | Python, FastAPI, REST, OpenAPI, Kafka, AsyncAPI, PostgreSQL, Redis |
-| Applied AI | Local LLMs, RAG, embeddings, OCR, llama.cpp, Open WebUI, model selection |
-| Engineering & reliability | Pytest, Playwright, Docker, Kubernetes, Jenkins, CI/CD, observability, Allure |
+**Architecture & integrations** · distributed systems, system design, API contracts, event-driven architecture
+
+![System Design](https://img.shields.io/badge/System%20Design-334155?style=for-the-badge) ![REST](https://img.shields.io/badge/REST-334155?style=for-the-badge) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-111827?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+**Backend & data** · service design, asynchronous messaging, relational storage
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Applied AI** · local models, retrieval-augmented generation, OCR, embeddings and evaluation
+
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![Local LLMs](https://img.shields.io/badge/Local%20LLMs-0F766E?style=for-the-badge) ![llama.cpp](https://img.shields.io/badge/llama.cpp-475569?style=for-the-badge) ![Open WebUI](https://img.shields.io/badge/Open%20WebUI-334155?style=for-the-badge&logo=openwebui&logoColor=white)
+
+**Engineering & reliability** · infrastructure, automation, observability and quality
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-3776AB?style=for-the-badge&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
 ## Professional interests
 
-- Solutions Architect / Integration Architect
-- AI Solutions Architect / Applied AI
+- Solutions Architecture / Integration Architecture
+- AI Solutions Architecture / Applied AI
 - Distributed systems and enterprise AI integration
+- Designing and building software products
 
-I also mentor engineers and create educational materials on QA automation, Python and testing in realistic distributed systems.
+Alongside engineering, I mentor developers and create learning resources.
 
 ## Connect
 
-- [YouTube — English](https://www.youtube.com/@danilfg)
-- [YouTube — Russian](https://www.youtube.com/@aqa_pro)
-- [Telegram — personal](https://t.me/danilfg)
-- [Telegram — IT mentoring](https://t.me/mentor_it_tech)
+[![YouTube EN](https://img.shields.io/badge/YouTube%20EN-DC2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@danilfg) [![YouTube RU](https://img.shields.io/badge/YouTube%20RU-DC2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aqa_pro) [![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/danilfg) [![IT Mentoring](https://img.shields.io/badge/IT%20Mentoring-334155?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mentor_it_tech)
+
