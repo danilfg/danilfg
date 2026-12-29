@@ -94,14 +94,9 @@ I work across several domains, from educational platforms to developer and produ
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-3776AB?style=for-the-badge&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
-## Professional interests
+## Knowledge sharing
 
-- Solutions Architecture / Integration Architecture
-- AI Solutions Architecture / Applied AI
-- Distributed systems and enterprise AI integration
-- 0-to-1 Product Engineering / Forward Deployed Engineering
-
-Alongside engineering, I mentor developers and create learning resources.
+I mentor engineers and publish technical resources on Python, integrations, distributed systems and engineering quality. Explore my [engineering guides and examples](https://github.com/danilfg/helpers) and the projects above.
 
 ## Connect
 
